@@ -1,0 +1,123 @@
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+.container {
+  max-width: 1200px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.navLogo {
+  height: 40px;
+}
+.nav-link {
+  color: #fff !important;
+}
+/* Header */
+header.masthead {
+  position: relative;
+  background-color: #f8f9fa;
+  padding-top: 8rem;
+  padding-bottom: 8rem;
+}
+
+header.masthead h2 {
+  color: #000;
+}
+header.masthead .overlay {
+  position: absolute;
+  background-color: #212529;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  opacity: 0.3;
+}
+
+@media (min-width: 768px) {
+  header.masthead {
+    padding-top: 12rem;
+    padding-bottom: 12rem;
+  }
+  header.masthead h1 {
+    font-size: 3rem;
+  }
+}
+/* Finish Header */
+
+.jumbotro {
+  background-color: #e9ecef;
+}
+
+.list_points {
+  list-style-type: decimal;
+}
+
+/* ===== Discoteca ADAD (acrescentado) ===== */
+:root {
+  --ink: #15181f;
+  --slate: #3b4252;
+  --mist: #eef1f4;
+  --label: #138a8a;
+  --gold: #e0a21b;
+}
+
+body {
+  background: var(--mist);
+  color: var(--ink);
+  font-family: 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.55;
+}
+h1, h2, h3, h4, h5, .brand { font-family: 'Bricolage Grotesque', 'Instrument Sans', system-ui, sans-serif; font-weight: 700; letter-spacing: -0.01em; }
+.container { max-width: 1100px; }
+a { color: var(--label); }
+a:focus-visible, .btn:focus-visible, .form-control:focus, .form-select:focus { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+.site-nav { background: var(--ink); }
+.site-nav .brand { font-size: 1.25rem; }
+.site-footer { background: var(--ink); color: #b9c0cc; }
+
+.btn-dark { background: var(--ink); border-color: var(--ink); }
+.btn-dark:hover { background: var(--slate); border-color: var(--slate); }
+.disc-card, .card { border: 1px solid #d8dde4; background: #fff; }
+.score { color: var(--gold); letter-spacing: 0.05em; font-weight: 600; }
+.top-row { border-bottom: 1px solid #d8dde4; }
+.meta dt { color: var(--slate); font-weight: 500; }
+
+/* Discos desenhados em CSS: vinil com sulcos e CD prateado. A cor do rótulo vem do género. */
+.disc { width: var(--size); height: var(--size); border-radius: 50%; position: relative; flex: none; box-shadow: 0 1px 2px rgba(0,0,0,.25); }
+.disc::before { content: ""; position: absolute; inset: 33%; border-radius: 50%; background: var(--label); }
+.disc::after { content: ""; position: absolute; inset: 47%; border-radius: 50%; background: var(--mist); }
+.disc-vinyl { background: repeating-radial-gradient(circle at center, #14161c 0 2px, #222631 2px 3px); }
+.disc-cd { background: conic-gradient(from 20deg, #eef2f6, #c3cfdb, #f8fafc, #a9b9c9, #e3eaf1, #bccad8, #eef2f6); }
+.disc-cd::before { opacity: .35; inset: 30%; }
